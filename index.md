@@ -48,7 +48,6 @@ To get notified about project news, subscribe to the [Chains mailing list](https
   - [The Design Space of Lockfiles Across Package Managers](https://link.springer.com/article/10.1007/s10664-025-10789-w), Empirical Software Engineering,   - Ensuring Software Bill of Materials Integrity: A Framework for Automated Validation of SBOMs, Master thesis Oscar Bergström, 2026
   - Evaluation of SBOM Generation Tools in the Rust Ecosystem: An Empirical Study of Dependency Reconstruction, Metadata Completeness, and BSI Compliance, Master thesis Trang Nguyen, 
   - [Trusting-Trust Attack against an Entire Linux Distribution through Binary Manipulation](http://arxiv.org/pdf/2607.24888), arXiv 2607.24888, 2026.
-* 2025
   - [Dirty-Waters-Action: Automated Feedback toward Cleaning Software Supply Chains](http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-373821), Master's thesis Diogo Gaspar, 2026
   - [NodeShield: Runtime Enforcement of Security-Enhanced SBOMs for Node.js](https://doi.org/10.1145/3719027.3765136), ACM CCS,
   - [ProtoDasty - Multi-label taint detection of prototype pollution](http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-378468) Master's thesis Mateus Marinheiro, 2026
@@ -58,7 +57,7 @@ To get notified about project news, subscribe to the [Chains mailing list](https
   - [Automatic Vulnerability Fixes for Securing GitHub Actions](http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-390841), Master's thesis Quang Minh Nguyen (2026)
   - [Automated Validation of Software Bills of Materials for Go Binaries Through Binary Analysis](http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-392893) Master thesis Oscar Bergström (2026)
     
-2025.
+* 2025
   - [Implementing in-toto SBOM Attestations in an Enterprise Context](http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-363613), Master's thesis Christofer Vikström, 2025.
   - [Dirty-Waters: Detecting Software Supply Chain Smells](https://dl.acm.org/doi/abs/10.1145/3696630.3728578), ACM FSE Companion, 2025.
   - [Software Bills of Materials in Maven Central](https://ieeexplore.ieee.org/abstract/document/11025737), Proceedings of MSR, 2025.
